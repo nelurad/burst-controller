@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+c/multiscale_memory
+.DS_Store

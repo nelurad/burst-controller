@@ -1,0 +1,201 @@
+{
+ "theta": 0.54510498046875,
+ "transfer": {
+  "abrupt (as tuned)": {
+   "controller": {
+    "events_per_step": 0.12275555555555555,
+    "mean_excess": 0.3008581447003718,
+    "ratio_to_budget_matched_uniform": 0.5177747247484747
+   },
+   "gate": {
+    "events_per_step": 0.12032222222222222,
+    "mean_excess": 0.22883528693139946,
+    "ratio_to_budget_matched_uniform": 0.3802187272196169
+   },
+   "noresource": {
+    "events_per_step": 0.15738888888888888,
+    "mean_excess": 0.26021729440784264,
+    "ratio_to_budget_matched_uniform": 0.5148911521159985
+   },
+   "gate_resource": {
+    "events_per_step": 0.11854444444444444,
+    "mean_excess": 0.2308030519410032,
+    "ratio_to_budget_matched_uniform": 0.4011704185675533
+   },
+   "bayes": {
+    "events_per_step": 0.12303333333333334,
+    "mean_excess": 0.22770208570759876,
+    "ratio_to_budget_matched_uniform": 0.41259260092081756
+   },
+   "metareset": {
+    "events_per_step": 0.12200555555555555,
+    "mean_excess": 0.2818611341731136,
+    "ratio_to_budget_matched_uniform": 0.5101052719041056
+   }
+  },
+  "gradual drift": {
+   "controller": {
+    "events_per_step": 0.12577222222222223,
+    "mean_excess": 0.2680759273037576,
+    "ratio_to_budget_matched_uniform": 0.9271736160324859
+   },
+   "gate": {
+    "events_per_step": 0.09863333333333332,
+    "mean_excess": 0.30281023973583077,
+    "ratio_to_budget_matched_uniform": 0.9370274110982786
+   },
+   "noresource": {
+    "events_per_step": 0.16287222222222222,
+    "mean_excess": 0.23532573494079229,
+    "ratio_to_budget_matched_uniform": 0.9064185312081859
+   },
+   "gate_resource": {
+    "events_per_step": 0.10298888888888888,
+    "mean_excess": 0.2957456872069644,
+    "ratio_to_budget_matched_uniform": 0.9356484605579787
+   },
+   "bayes": {
+    "events_per_step": 0.10806666666666666,
+    "mean_excess": 0.2862104020672469,
+    "ratio_to_budget_matched_uniform": 0.9333908214302533
+   },
+   "metareset": {
+    "events_per_step": 0.08530555555555555,
+    "mean_excess": 0.5222396142214153,
+    "ratio_to_budget_matched_uniform": 1.464446114172218
+   }
+  },
+  "mixed": {
+   "controller": {
+    "events_per_step": 0.12320555555555555,
+    "mean_excess": 0.2537149211236321,
+    "ratio_to_budget_matched_uniform": 0.7434738983099956
+   },
+   "gate": {
+    "events_per_step": 0.10822222222222223,
+    "mean_excess": 0.24444907333143703,
+    "ratio_to_budget_matched_uniform": 0.6955809611445065
+   },
+   "noresource": {
+    "events_per_step": 0.16272222222222224,
+    "mean_excess": 0.22910963699935935,
+    "ratio_to_budget_matched_uniform": 0.7419496390925573
+   },
+   "gate_resource": {
+    "events_per_step": 0.11146111111111111,
+    "mean_excess": 0.2421042482761983,
+    "ratio_to_budget_matched_uniform": 0.6773565757896549
+   },
+   "bayes": {
+    "events_per_step": 0.11381111111111111,
+    "mean_excess": 0.2361733792109276,
+    "ratio_to_budget_matched_uniform": 0.6550861909756815
+   },
+   "metareset": {
+    "events_per_step": 0.08949444444444445,
+    "mean_excess": 0.3682880419344807,
+    "ratio_to_budget_matched_uniform": 0.90197156267522
+   }
+  },
+  "noisier outcomes (2x sd)": {
+   "controller": {
+    "events_per_step": 0.1293888888888889,
+    "mean_excess": 0.8985457533382445,
+    "ratio_to_budget_matched_uniform": 0.7969649404071474
+   },
+   "gate": {
+    "events_per_step": 0.11592777777777778,
+    "mean_excess": 0.7902924837415597,
+    "ratio_to_budget_matched_uniform": 0.6510327940147913
+   },
+   "noresource": {
+    "events_per_step": 0.17286666666666667,
+    "mean_excess": 0.8104686826486555,
+    "ratio_to_budget_matched_uniform": 0.7796853783048895
+   },
+   "gate_resource": {
+    "events_per_step": 0.12172222222222223,
+    "mean_excess": 0.7701542836534263,
+    "ratio_to_budget_matched_uniform": 0.688098821665438
+   },
+   "bayes": {
+    "events_per_step": 0.27737222222222224,
+    "mean_excess": 0.671515810287551,
+    "ratio_to_budget_matched_uniform": 0.7197251006721515
+   },
+   "metareset": {
+    "events_per_step": 0.08361666666666666,
+    "mean_excess": 1.2504370509760652,
+    "ratio_to_budget_matched_uniform": 0.8929257407302963
+   }
+  },
+  "quieter outcomes (0.5x sd)": {
+   "controller": {
+    "events_per_step": 0.11265555555555555,
+    "mean_excess": 0.1512855629495052,
+    "ratio_to_budget_matched_uniform": 0.307846127119615
+   },
+   "gate": {
+    "events_per_step": 0.11832222222222222,
+    "mean_excess": 0.10311396791551597,
+    "ratio_to_budget_matched_uniform": 0.2173322328526951
+   },
+   "noresource": {
+    "events_per_step": 0.1405722222222222,
+    "mean_excess": 0.12444878302851163,
+    "ratio_to_budget_matched_uniform": 0.32266306948277346
+   },
+   "gate_resource": {
+    "events_per_step": 0.11698333333333333,
+    "mean_excess": 0.10567142515869701,
+    "ratio_to_budget_matched_uniform": 0.2337034938664984
+   },
+   "bayes": {
+    "events_per_step": 0.09348333333333333,
+    "mean_excess": 0.1068323283885075,
+    "ratio_to_budget_matched_uniform": 0.19115211941447297
+   },
+   "metareset": {
+    "events_per_step": 0.21671666666666667,
+    "mean_excess": 0.10545573036246265,
+    "ratio_to_budget_matched_uniform": 0.36583001466402554
+   }
+  },
+  "changes 4x as often": {
+   "controller": {
+    "events_per_step": 0.13628333333333334,
+    "mean_excess": 0.7848786460849917,
+    "ratio_to_budget_matched_uniform": 0.4756213234432824
+   },
+   "gate": {
+    "events_per_step": 0.20193888888888892,
+    "mean_excess": 0.3946044075169259,
+    "ratio_to_budget_matched_uniform": 0.3264709476002667
+   },
+   "noresource": {
+    "events_per_step": 0.17641666666666667,
+    "mean_excess": 0.5679079367580102,
+    "ratio_to_budget_matched_uniform": 0.42208214070658356
+   },
+   "gate_resource": {
+    "events_per_step": 0.19160555555555558,
+    "mean_excess": 0.42803459344223466,
+    "ratio_to_budget_matched_uniform": 0.3493677608472844
+   },
+   "bayes": {
+    "events_per_step": 0.22005555555555553,
+    "mean_excess": 0.3549564996360649,
+    "ratio_to_budget_matched_uniform": 0.3216003892096295
+   },
+   "metareset": {
+    "events_per_step": 0.22222777777777775,
+    "mean_excess": 1.9549857057932736,
+    "ratio_to_budget_matched_uniform": 1.8051533675165814
+   }
+  }
+ },
+ "theta_gate_resource": 0.52423095703125,
+ "theta_bayes": 0.01947021484375,
+ "theta_metareset": 0.86883544921875,
+ "metareset_tau_c": 10.0
+}
